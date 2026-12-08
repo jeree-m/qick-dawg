@@ -1,5 +1,6 @@
 
 from .nvqicksweep import NVQickSweep
+from .nvqicksweep_reverse import NVQickSweepReverse
 from .nvconfiguration import NVConfiguration
 from .nvaverageprogram import NVAveragerProgram
 
@@ -16,6 +17,8 @@ from .integrated_readout_window import IntegratedReadoutWindow
 from .rabisweep import RabiSweep
 from .hahnechodelaysweep import HahnEchoDelaySweep
 from .t1delaysweep import T1DelaySweep
+from .t1delaysweep_reverse import T1DelaySweepReverse
+from .t1delaysweepswap import T1DelaySweepSwap  
 from .gatesweep import GateSweep
 from .ramsey import Ramsey
 from .cpmgxy8ndelaysweep import CPMGXY8nDelaySweep
